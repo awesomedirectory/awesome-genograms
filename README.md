@@ -8,6 +8,7 @@ This list covers tools ranging from clinical assessment diagrams for social work
 
 - [Modern Genogram Builders](#modern-genogram-builders)
 - [Free Printable Genogram PDFs](#free-printable-genogram-pdfs)
+- [Open Standards & Symbol Sets](#open-standards--symbol-sets)
 - [Professional & Clinical Tools](#professional--clinical-tools)
 - [Developer Libraries & APIs](#developer-libraries--apis)
 - [Genealogy & DNA Platforms](#genealogy--dna-platforms)
@@ -55,6 +56,12 @@ For teaching (English):
 
 * [Genogram Symbols Chart (PNG)](https://genogramai.com/images/genogram-symbols-chart.png) - One-page image of standard genogram notation with the meaning of each symbol, with copy-paste embed code and a citation on the [genogram symbols guide](https://genogramai.com/guide/genogram-symbols#cite-symbols-chart).
 * [10 Genogram Examples for Students (PDF)](https://genogramai.com/genogram-examples-for-students.pdf) - Free 12-page classroom handout: ten worked fictional family genograms, from notation basics to a family-of-origin assignment, each with what to look for and a discussion question.
+
+## Open Standards & Symbol Sets
+*Openly licensed notation, data formats and symbol libraries you can reuse in your own tools, slides and coursework.*
+
+* [Open Genogram Notation](https://github.com/GenogramAI/open-genogram-notation) - Open standard for genogram symbols published by GenogramAI under CC BY 4.0: 177 symbols with stable ids, a [readable spec](https://genogramai.com/notation), a Genogram JSON interchange format with a [JSON Schema](https://genogramai.com/schemas/genogram/v1.json), one SVG per symbol, draw.io and Excalidraw libraries, and an [MCP server](https://genogramai.com/mcp) that lets AI assistants look up what each symbol means.
+* [Embeddable genogram maker](https://genogramai.com/embed) - Copy-paste embed code that puts the free GenogramAI drawing tool on a LibGuide, Canvas or Moodle page, or any website, so students can draw a genogram without leaving the course page.
 
 ## Professional & Clinical Tools
 *Heavy-duty software used by social workers, family therapists, and medical geneticists.*
