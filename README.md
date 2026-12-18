@@ -86,6 +86,7 @@ For teaching (English):
 * [MyHeritage](https://www.myheritage.com) - Global discovery platform for family history and DNA testing.
 * [GEDmatch](https://www.gedmatch.com) - Tools for DNA and genealogical analysis.
 * [Gramps](https://gramps-project.org) - A free software project and community for genealogy research.
+* [PhotoConnect](https://photoconnect.pl/) - Free photo organizer for family history: add names, dates and places to old photos, import GEDCOM. App works offline.
 
 ---
 
