@@ -20,6 +20,7 @@ This list covers tools ranging from clinical assessment diagrams for social work
 *Next-generation tools focusing on AI, automation, and user experience.*
 
 * **[GenogramAI](https://genogramai.com)** - AI-powered genogram creation tool that automates family mapping for therapists and professionals. Its [free genogram maker](https://genogramai.com/free-genogram-maker) lets you draw in the browser without an account, and the [AI genogram maker](https://genogramai.com/genogram-creator) builds a McGoldrick-standard genogram from a plain-English description, with [ready-made genogram templates](https://genogramai.com/genogram-template) and a complete [genogram symbols reference](https://genogramai.com/guide/genogram-symbols).
+* **[OpenGenogram](https://opengenogram.com)** - Simple genogram editor without AI, free to start, in the browser or as a [Mac or Windows app](https://opengenogram.com/download/). Type a name, click where the next person goes, and the chart arranges itself.
 * [Family Trees](https://familytreesapp.com) - Photo-first family tree for iPhone and iPad: add relatives with one tap, get birthday and anniversary reminders, share tribute cards, import GEDCOM.
 * [Genogram Creator](https://genogramcreator.com) - Native iPad and Mac genogram maker with 100+ clinical symbols, Apple Pencil annotation, and PDF/PNG/SVG export. Works fully offline with no account required, which keeps client family data on-device.
 * [Ecomap Creator](https://ecomapcreator.com) - Native iPad and web ecomap tool using Hartman-standard notation, with energy-flow direction on every connection, 18 system categories, and 9 clinical templates. Exports PDF/PNG/SVG and works offline with on-device encryption.
@@ -57,10 +58,23 @@ For teaching (English):
 * [Genogram Symbols Chart (PNG)](https://genogramai.com/images/genogram-symbols-chart.png) - One-page image of standard genogram notation with the meaning of each symbol, with copy-paste embed code and a citation on the [genogram symbols guide](https://genogramai.com/guide/genogram-symbols#cite-symbols-chart).
 * [10 Genogram Examples for Students (PDF)](https://genogramai.com/genogram-examples-for-students.pdf) - Free 12-page classroom handout: ten worked fictional family genograms, from notation basics to a family-of-origin assignment, each with what to look for and a discussion question.
 
+### One-page sheets from OpenGenogram
+
+[Free sheets to print](https://opengenogram.com/notation/printables/), drawn in Open Genogram Notation (English):
+
+* [Genogram symbols cheat sheet](https://opengenogram.com/notation/printables/genogram-symbols-cheat-sheet/)
+* [Genogram relationship lines](https://opengenogram.com/notation/printables/genogram-relationship-lines/)
+* [Couple and child symbols](https://opengenogram.com/notation/printables/genogram-couple-and-child-symbols/)
+* [Medical genogram symbols](https://opengenogram.com/notation/printables/medical-genogram-symbols/)
+* [Family background symbols](https://opengenogram.com/notation/printables/family-background-symbols/)
+* [How to read a genogram](https://opengenogram.com/notation/printables/how-to-read-a-genogram/)
+* [Blank genogram template](https://opengenogram.com/notation/printables/blank-genogram-template/)
+
 ## Open Standards & Symbol Sets
 *Openly licensed notation, data formats and symbol libraries you can reuse in your own tools, slides and coursework.*
 
-* [Open Genogram Notation](https://github.com/GenogramAI/open-genogram-notation) - Open standard for genogram symbols published by GenogramAI under CC BY 4.0: 177 symbols with stable ids, a [readable spec](https://genogramai.com/notation), a Genogram JSON interchange format with a [JSON Schema](https://genogramai.com/schemas/genogram/v1.json), one SVG per symbol, draw.io and Excalidraw libraries, and an [MCP server](https://genogramai.com/mcp) that lets AI assistants look up what each symbol means.
+* [Open Genogram Notation](https://github.com/GenogramAI/open-genogram-notation) - Open standard for genogram symbols by GenogramAI in collaboration with OpenGenogram, under CC BY 4.0: 177 symbols with stable ids, a [readable spec](https://genogramai.com/notation), a Genogram JSON interchange format with a [JSON Schema](https://genogramai.com/schemas/genogram/v1.json), one SVG per symbol, draw.io and Excalidraw libraries, and an [MCP server](https://genogramai.com/mcp) that lets AI assistants look up what each symbol means.
+* [Genogram symbols, one page each](https://opengenogram.com/notation/) - OpenGenogram's guide to the notation: what every symbol means, how to draw it, and an example family that uses it.
 * [Embeddable genogram maker](https://genogramai.com/embed) - Copy-paste embed code that puts the free GenogramAI drawing tool on a LibGuide, Canvas or Moodle page, or any website, so students can draw a genogram without leaving the course page.
 
 ## Professional & Clinical Tools
